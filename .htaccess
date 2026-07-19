@@ -1,0 +1,2 @@
+RewriteEngine On
+RewriteRule ^(.*)$ https://github.com/AaronNGray [R=301,L]
